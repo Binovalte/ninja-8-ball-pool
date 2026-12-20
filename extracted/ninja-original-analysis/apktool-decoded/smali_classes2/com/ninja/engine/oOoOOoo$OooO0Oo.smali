@@ -1,0 +1,24 @@
+.class public interface abstract Lcom/ninja/engine/oOoOOoo$OooO0Oo;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/ninja/engine/oOoOOoo;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "OooO0Oo"
+.end annotation
+
+
+# static fields
+.field public static final OooO00o:I = 0x0
+
+.field public static final OooO0O0:I = 0x1
+
+.field public static final OooO0OO:I = 0x2
+
+.field public static final OooO0Oo:I = 0x3

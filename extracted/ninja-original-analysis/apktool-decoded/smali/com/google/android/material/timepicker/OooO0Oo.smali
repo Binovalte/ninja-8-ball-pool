@@ -1,0 +1,328 @@
+.class public Lcom/google/android/material/timepicker/OooO0Oo;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/widget/TextView$OnEditorActionListener;
+.implements Landroid/view/View$OnKeyListener;
+
+
+# instance fields
+.field public final OooOOoo:Lcom/google/android/material/timepicker/ChipTextInputComboView;
+
+.field public final OooOo0:Lcom/ninja/engine/zz;
+
+.field public final OooOo00:Lcom/google/android/material/timepicker/ChipTextInputComboView;
+
+.field public OooOo0O:Z
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/material/timepicker/ChipTextInputComboView;Lcom/google/android/material/timepicker/ChipTextInputComboView;Lcom/ninja/engine/zz;)V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    const/4 v0, 0x0
+
+    .line 5
+    iput-boolean v0, p0, Lcom/google/android/material/timepicker/OooO0Oo;->OooOo0O:Z
+
+    .line 6
+    .line 7
+    iput-object p1, p0, Lcom/google/android/material/timepicker/OooO0Oo;->OooOOoo:Lcom/google/android/material/timepicker/ChipTextInputComboView;
+
+    .line 8
+    .line 9
+    iput-object p2, p0, Lcom/google/android/material/timepicker/OooO0Oo;->OooOo00:Lcom/google/android/material/timepicker/ChipTextInputComboView;
+
+    .line 10
+    .line 11
+    iput-object p3, p0, Lcom/google/android/material/timepicker/OooO0Oo;->OooOo0:Lcom/ninja/engine/zz;
+
+    .line 12
+    .line 13
+    return-void
+.end method
+
+
+# virtual methods
+.method public OooO00o()V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/timepicker/OooO0Oo;->OooOOoo:Lcom/google/android/material/timepicker/ChipTextInputComboView;
+
+    invoke-virtual {v0}, Lcom/google/android/material/timepicker/ChipTextInputComboView;->OooO0o()Lcom/google/android/material/textfield/TextInputLayout;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/google/android/material/timepicker/OooO0Oo;->OooOo00:Lcom/google/android/material/timepicker/ChipTextInputComboView;
+
+    invoke-virtual {v1}, Lcom/google/android/material/timepicker/ChipTextInputComboView;->OooO0o()Lcom/google/android/material/textfield/TextInputLayout;
+
+    move-result-object v1
+
+    invoke-virtual {v0}, Lcom/google/android/material/textfield/TextInputLayout;->getEditText()Landroid/widget/EditText;
+
+    move-result-object v0
+
+    invoke-virtual {v1}, Lcom/google/android/material/textfield/TextInputLayout;->getEditText()Landroid/widget/EditText;
+
+    move-result-object v1
+
+    const v2, 0x10000005
+
+    invoke-virtual {v0, v2}, Landroid/widget/TextView;->setImeOptions(I)V
+
+    const v2, 0x10000006
+
+    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setImeOptions(I)V
+
+    invoke-virtual {v0, p0}, Landroid/widget/TextView;->setOnEditorActionListener(Landroid/widget/TextView$OnEditorActionListener;)V
+
+    invoke-virtual {v0, p0}, Landroid/view/View;->setOnKeyListener(Landroid/view/View$OnKeyListener;)V
+
+    invoke-virtual {v1, p0}, Landroid/view/View;->setOnKeyListener(Landroid/view/View$OnKeyListener;)V
+
+    return-void
+.end method
+
+.method public final OooO0O0(Landroid/widget/EditText;)V
+    .locals 2
+
+    .line 1
+    invoke-virtual {p1}, Landroid/widget/TextView;->getSelectionStart()I
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    invoke-virtual {p1}, Landroid/widget/TextView;->length()I
+
+    move-result v0
+
+    const/4 v1, 0x2
+
+    if-ne v0, v1, :cond_0
+
+    invoke-virtual {p1}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Landroid/text/Editable;->clear()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final OooO0OO(I)V
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/timepicker/OooO0Oo;->OooOo00:Lcom/google/android/material/timepicker/ChipTextInputComboView;
+
+    const/16 v1, 0xc
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x1
+
+    if-ne p1, v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    invoke-virtual {v0, v1}, Lcom/google/android/material/timepicker/ChipTextInputComboView;->setChecked(Z)V
+
+    iget-object v0, p0, Lcom/google/android/material/timepicker/OooO0Oo;->OooOOoo:Lcom/google/android/material/timepicker/ChipTextInputComboView;
+
+    const/16 v1, 0xa
+
+    if-ne p1, v1, :cond_1
+
+    const/4 v2, 0x1
+
+    :cond_1
+    invoke-virtual {v0, v2}, Lcom/google/android/material/timepicker/ChipTextInputComboView;->setChecked(Z)V
+
+    iget-object v0, p0, Lcom/google/android/material/timepicker/OooO0Oo;->OooOo0:Lcom/ninja/engine/zz;
+
+    iput p1, v0, Lcom/ninja/engine/zz;->OooOo:I
+
+    return-void
+.end method
+
+.method public final OooO0Oo(ILandroid/view/KeyEvent;Landroid/widget/EditText;)Z
+    .locals 3
+
+    .line 1
+    invoke-virtual {p3}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    :cond_0
+    const/4 v2, 0x7
+
+    if-lt p1, v2, :cond_1
+
+    const/16 v2, 0x10
+
+    if-gt p1, v2, :cond_1
+
+    invoke-virtual {p2}, Landroid/view/KeyEvent;->getAction()I
+
+    move-result p1
+
+    const/4 p2, 0x1
+
+    if-ne p1, p2, :cond_1
+
+    invoke-virtual {p3}, Landroid/widget/TextView;->getSelectionStart()I
+
+    move-result p1
+
+    const/4 v2, 0x2
+
+    if-ne p1, v2, :cond_1
+
+    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
+
+    move-result p1
+
+    if-ne p1, v2, :cond_1
+
+    const/16 p1, 0xc
+
+    invoke-virtual {p0, p1}, Lcom/google/android/material/timepicker/OooO0Oo;->OooO0OO(I)V
+
+    return p2
+
+    :cond_1
+    invoke-virtual {p0, p3}, Lcom/google/android/material/timepicker/OooO0Oo;->OooO0O0(Landroid/widget/EditText;)V
+
+    return v1
+.end method
+
+.method public final OooO0o0(ILandroid/view/KeyEvent;Landroid/widget/EditText;)Z
+    .locals 1
+
+    .line 1
+    const/16 v0, 0x43
+
+    if-ne p1, v0, :cond_0
+
+    invoke-virtual {p2}, Landroid/view/KeyEvent;->getAction()I
+
+    move-result p1
+
+    if-nez p1, :cond_0
+
+    invoke-virtual {p3}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    move-result-object p1
+
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    const/16 p1, 0xa
+
+    invoke-virtual {p0, p1}, Lcom/google/android/material/timepicker/OooO0Oo;->OooO0OO(I)V
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_0
+    invoke-virtual {p0, p3}, Lcom/google/android/material/timepicker/OooO0Oo;->OooO0O0(Landroid/widget/EditText;)V
+
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public onEditorAction(Landroid/widget/TextView;ILandroid/view/KeyEvent;)Z
+    .locals 0
+
+    const/4 p1, 0x5
+
+    if-ne p2, p1, :cond_0
+
+    const/4 p1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p1, 0x0
+
+    :goto_0
+    if-eqz p1, :cond_1
+
+    const/16 p2, 0xc
+
+    invoke-virtual {p0, p2}, Lcom/google/android/material/timepicker/OooO0Oo;->OooO0OO(I)V
+
+    :cond_1
+    return p1
+.end method
+
+.method public onKey(Landroid/view/View;ILandroid/view/KeyEvent;)Z
+    .locals 3
+
+    iget-boolean v0, p0, Lcom/google/android/material/timepicker/OooO0Oo;->OooOo0O:Z
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_0
+
+    return v1
+
+    :cond_0
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/google/android/material/timepicker/OooO0Oo;->OooOo0O:Z
+
+    check-cast p1, Landroid/widget/EditText;
+
+    iget-object v0, p0, Lcom/google/android/material/timepicker/OooO0Oo;->OooOo0:Lcom/ninja/engine/zz;
+
+    iget v0, v0, Lcom/ninja/engine/zz;->OooOo:I
+
+    const/16 v2, 0xc
+
+    if-ne v0, v2, :cond_1
+
+    invoke-virtual {p0, p2, p3, p1}, Lcom/google/android/material/timepicker/OooO0Oo;->OooO0o0(ILandroid/view/KeyEvent;Landroid/widget/EditText;)Z
+
+    move-result p1
+
+    goto :goto_0
+
+    :cond_1
+    invoke-virtual {p0, p2, p3, p1}, Lcom/google/android/material/timepicker/OooO0Oo;->OooO0Oo(ILandroid/view/KeyEvent;Landroid/widget/EditText;)Z
+
+    move-result p1
+
+    :goto_0
+    iput-boolean v1, p0, Lcom/google/android/material/timepicker/OooO0Oo;->OooOo0O:Z
+
+    return p1
+.end method

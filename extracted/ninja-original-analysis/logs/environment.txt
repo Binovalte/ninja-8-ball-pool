@@ -1,0 +1,10 @@
+Artifact: /root/ninja.apk
+Size: 14038148 bytes
+SHA-256: 1fc77a4f9cb54c4293655f08013f59c72a91097342b97783dac27703e5808065
+APKTool: 3.0.3-dirty
+JADX: 1.5.7
+Ghidra: application.version=12.2
+Java: openjdk version "25.0.5.1" 2026-11-17
+readelf: GNU readelf (GNU Binutils for Ubuntu) 2.42
+Python: Python 3.12.3
+Host: Linux 6.17.0-PRoot-Distro aarch64 GNU/Linux

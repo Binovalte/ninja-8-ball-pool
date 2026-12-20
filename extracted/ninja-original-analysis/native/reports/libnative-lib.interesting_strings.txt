@@ -1,0 +1,193 @@
+ HTTP/1.0
+()Landroid/content/pm/PackageManager;
+(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;
+.comment
+/code_cache/engine
+/data/ap
+/data/media
+/data/us
+/data/user/0/
+/proc/self/cmdline
+/proc/self/maps
+/proc/self/task
+/proc/self/task/%s/comm
+/v1/engine
+Android (12470979, +pgo, +bolt, +lto, +mlgo, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+Android (13818152, +pgo, +bolt, +lto, +mlgo, based on r563880b) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 5e96669f06077099aa41290cdb4c5e6fa0f59349)
+Android (13818152, based on r563880b) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 5e96669f06077099aa41290cdb4c5e6fa0f59349)
+ENGINE_START
+Java_com_app_framework_core_NativeCore_engineStatus
+Java_com_app_framework_core_NativeCore_isEngineCached
+Java_com_app_framework_core_NativeCore_startEngine
+Java_com_app_framework_core_NativeCore_startEnginePrefetch
+Java_com_ninja_engine_MainActivity_generateTokenKey
+Java_com_ninja_engine_MainActivity_getApplicationInfo
+Java_com_ninja_engine_MainActivity_getURL
+Java_com_ninja_engine_encryption_EncryptorInstance_TextDecryptor
+Java_com_ninja_engine_encryption_EncryptorInstance_addExternalProtectedSurface
+Java_com_ninja_engine_encryption_EncryptorInstance_decryptOpenSSL256bit
+Java_com_ninja_engine_encryption_EncryptorInstance_getProtectedData
+Java_com_ninja_engine_encryption_EncryptorInstance_get_1XxX_1converter_1data
+Java_com_ninja_engine_encryption_EncryptorInstance_get_1XxX_1data
+Java_com_ninja_engine_services_DisplayScreenLayout_setRecorderWindowLayoutParams
+Linker: LLD 21.0.0 (/mnt/disks/build-disk/src/googleplex-android/llvm-r563880-release/out/llvm-project/llvm 5e96669f06077099aa41290cdb4c5e6fa0f59349)
+N10__cxxabiv121__vmi_class_type_infoE
+Popping empty vector!
+TUVWXYZ[t/Proxy
+The future has already been retrieved from the promise or packaged_task.
+_Sat unsigned _Accum
+_Sat unsigned _Fract
+_Sat unsigned long _Accum
+_Sat unsigned long _Fract
+_Sat unsigned short _Accum
+_Sat unsigned short _Fract
+__llvm_fs_discriminator__
+_ninja/v1/session-key
+android/content/pm/PackageInfo
+android/content/pm/PackageManager
+cVM8e7YZG4nLeCTB
+char *sodium_bin2base64(char *const, const size_t, const unsigned char *const, const size_t, const int)
+com.ninja.engine
+crypto_aead_aegis128l_decrypt
+crypto_aead_aegis128l_decrypt_detached
+crypto_aead_aegis128l_encrypt
+crypto_aead_aegis128l_encrypt_detached
+crypto_aead_aegis128l_keybytes
+crypto_aead_aegis128l_keygen
+crypto_aead_aegis256_decrypt
+crypto_aead_aegis256_decrypt_detached
+crypto_aead_aegis256_encrypt
+crypto_aead_aegis256_encrypt_detached
+crypto_aead_aegis256_keybytes
+crypto_aead_aegis256_keygen
+crypto_aead_aes256gcm_decrypt
+crypto_aead_aes256gcm_decrypt_afternm
+crypto_aead_aes256gcm_decrypt_detached
+crypto_aead_aes256gcm_decrypt_detached_afternm
+crypto_aead_aes256gcm_encrypt
+crypto_aead_aes256gcm_encrypt_afternm
+crypto_aead_aes256gcm_encrypt_detached
+crypto_aead_aes256gcm_encrypt_detached_afternm
+crypto_aead_chacha20poly1305_decrypt
+crypto_aead_chacha20poly1305_decrypt_detached
+crypto_aead_chacha20poly1305_encrypt
+crypto_aead_chacha20poly1305_encrypt_detached
+crypto_aead_chacha20poly1305_ietf_decrypt
+crypto_aead_chacha20poly1305_ietf_decrypt_detached
+crypto_aead_chacha20poly1305_ietf_encrypt
+crypto_aead_chacha20poly1305_ietf_encrypt_detached
+crypto_aead_chacha20poly1305_ietf_keybytes
+crypto_aead_chacha20poly1305_ietf_keygen
+crypto_aead_chacha20poly1305_keybytes
+crypto_aead_chacha20poly1305_keygen
+crypto_core_salsa20_keybytes
+crypto_generichash_keybytes
+crypto_generichash_keybytes_max
+crypto_generichash_keybytes_min
+crypto_generichash_keygen
+crypto_onetimeauth_poly1305_keybytes
+crypto_onetimeauth_poly1305_keygen
+crypto_sign
+crypto_sign_bytes
+crypto_sign_detached
+crypto_sign_ed25519
+crypto_sign_ed25519_bytes
+crypto_sign_ed25519_detached
+crypto_sign_ed25519_keypair
+crypto_sign_ed25519_messagebytes_max
+crypto_sign_ed25519_open
+crypto_sign_ed25519_pk_to_curve25519
+crypto_sign_ed25519_publickeybytes
+crypto_sign_ed25519_secretkeybytes
+crypto_sign_ed25519_seed_keypair
+crypto_sign_ed25519_seedbytes
+crypto_sign_ed25519_sk_to_curve25519
+crypto_sign_ed25519_sk_to_pk
+crypto_sign_ed25519_sk_to_seed
+crypto_sign_ed25519_verify_detached
+crypto_sign_ed25519ph_final_create
+crypto_sign_ed25519ph_final_verify
+crypto_sign_ed25519ph_init
+crypto_sign_ed25519ph_statebytes
+crypto_sign_ed25519ph_update
+crypto_sign_final_create
+crypto_sign_final_verify
+crypto_sign_init
+crypto_sign_keypair
+crypto_sign_messagebytes_max
+crypto_sign_open
+crypto_sign_primitive
+crypto_sign_publickeybytes
+crypto_sign_secretkeybytes
+crypto_sign_seed_keypair
+crypto_sign_seedbytes
+crypto_sign_statebytes
+crypto_sign_update
+crypto_sign_verify_detached
+crypto_stream_chacha20_ietf_keybytes
+crypto_stream_chacha20_ietf_keygen
+crypto_stream_chacha20_keybytes
+crypto_stream_chacha20_keygen
+crypto_stream_salsa20_keybytes
+crypto_stream_salsa20_keygen
+device_id
+digestEncryptionAlgorithmId
+dollar-sign
+encryptedDigest
+engine
+equals-sign
+frida-bootstrap
+frida_ag
+frida_bootstrap
+gatekeeper_engine_cached
+gatekeeper_engine_status
+gatekeeper_prefetch_engine
+gatekeeper_start_engine
+getPackageInfo
+getPackageManager
+greater-than-sign
+hook.apk
+http://api.sultandx.com:8880
+int crypto_generichash_blake2b_final(crypto_generichash_blake2b_state *, unsigned char *, const size_t)
+invalid number; expected digit after exponent sign
+less-than-sign
+libnative-lib.so
+libst-engine.so
+number-sign
+object key
+out/llvm-project/libcxxabi/src/cxa_demangle.cpp
+out/llvm-project/libcxxabi/src/demangle/ItaniumDemangle.h
+out/llvm-project/libcxxabi/src/demangle/Utility.h
+out/llvm-project/libcxxabi/src/fallback_malloc.cpp
+out/llvm-project/libcxxabi/src/private_typeinfo.cpp
+percent-sign
+plus-sign
+pthread_cond_signal
+pthread_key_create
+pthread_key_delete
+random_device failed to open 
+random_device got EOF
+random_device got an unexpected error
+signature
+signatureAlgorithm
+signatureValue
+signed char
+signerInfo
+signerInfos
+subjectPublicKeyInfo
+unknown token
+unsigned 
+unsigned _Accum
+unsigned _Fract
+unsigned __int128
+unsigned char
+unsigned int
+unsigned long
+unsigned long _Accum
+unsigned long _Fract
+unsigned long long
+unsigned short
+unsigned short _Accum
+unsigned short _Fract
+user-device-id
+ybfrida-gadget

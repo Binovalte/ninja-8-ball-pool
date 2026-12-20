@@ -1,0 +1,64 @@
+.class public final Lcom/ninja/engine/ooo0oOo;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public static final OooO00o(Lcom/ninja/engine/oo0OO00;)Lcom/ninja/engine/ooO0Oo00;
+    .locals 1
+    .annotation build Lcom/ninja/engine/ooOOOooo;
+    .end annotation
+
+    .annotation build Lcom/ninja/engine/ooOoO0;
+    .end annotation
+
+    .annotation build Lcom/ninja/engine/qt;
+        version = "1.9"
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/ninja/engine/oo0OO00<",
+            "-",
+            "Lcom/ninja/engine/ooO0Oo00$OooO00o;",
+            "Lcom/ninja/engine/hE;",
+            ">;)",
+            "Lcom/ninja/engine/ooO0Oo00;"
+        }
+    .end annotation
+
+    .line 1
+    const-string v0, "builderAction"
+
+    .line 2
+    .line 3
+    invoke-static {p0, v0}, Lcom/ninja/engine/ooooo0;->OooOOOo(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v0, Lcom/ninja/engine/ooO0Oo00$OooO00o;
+
+    .line 7
+    .line 8
+    invoke-direct {v0}, Lcom/ninja/engine/ooO0Oo00$OooO00o;-><init>()V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-interface {p0, v0}, Lcom/ninja/engine/oo0OO00;->OooOoO(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-virtual {v0}, Lcom/ninja/engine/ooO0Oo00$OooO00o;->OooO00o()Lcom/ninja/engine/ooO0Oo00;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p0
+
+    .line 18
+    return-object p0
+.end method

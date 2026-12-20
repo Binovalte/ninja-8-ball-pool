@@ -1,0 +1,68 @@
+.class public final enum Lcom/ninja/engine/oOoo0ooo$OooO0OO;
+.super Lcom/ninja/engine/oOoo0ooo;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/ninja/engine/oOoo0ooo;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x4009
+    name = null
+.end annotation
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;I)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-direct {p0, p1, p2, v0}, Lcom/ninja/engine/oOoo0ooo;-><init>(Ljava/lang/String;ILcom/ninja/engine/oOoo0ooo$OooO00o;)V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+
+# virtual methods
+.method public OooO0OO(Ljava/lang/reflect/Field;)Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    const-string v0, " "
+
+    .line 6
+    .line 7
+    invoke-static {p1, v0}, Lcom/ninja/engine/oOoo0ooo;->OooO0o0(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p1
+
+    .line 11
+    invoke-static {p1}, Lcom/ninja/engine/oOoo0ooo;->OooO0o(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p1
+
+    .line 15
+    return-object p1
+.end method

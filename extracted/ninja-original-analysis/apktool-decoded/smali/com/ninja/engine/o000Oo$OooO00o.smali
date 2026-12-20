@@ -1,0 +1,71 @@
+.class public Lcom/ninja/engine/o000Oo$OooO00o;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/ninja/engine/o000Oo;->OooO(Landroid/app/Activity;)Z
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic OooOOoo:Lcom/ninja/engine/o000Oo$OooO0Oo;
+
+.field public final synthetic OooOo00:Ljava/lang/Object;
+
+
+# direct methods
+.method public constructor <init>(Lcom/ninja/engine/o000Oo$OooO0Oo;Ljava/lang/Object;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lcom/ninja/engine/o000Oo$OooO00o;->OooOOoo:Lcom/ninja/engine/o000Oo$OooO0Oo;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lcom/ninja/engine/o000Oo$OooO00o;->OooOo00:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/ninja/engine/o000Oo$OooO00o;->OooOOoo:Lcom/ninja/engine/o000Oo$OooO0Oo;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lcom/ninja/engine/o000Oo$OooO00o;->OooOo00:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    iput-object v1, v0, Lcom/ninja/engine/o000Oo$OooO0Oo;->OooO00o:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    return-void
+.end method

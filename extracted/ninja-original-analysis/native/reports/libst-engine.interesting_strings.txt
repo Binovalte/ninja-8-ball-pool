@@ -1,0 +1,24 @@
+.comment
+/proc/self/cmdline
+Android (8075178, based on r437112b) clang version 14.0.1 (https://android.googlesource.com/toolchain/llvm-project 8671348b81b95fc603505dfc881b45103bee1731)
+Friday
+N10__cxxabiv121__vmi_class_type_infoE
+The future has already been retrieved from the promise or packaged_task.
+dollar-sign
+equals-sign
+greater-than-sign
+less-than-sign
+libst-engine.so
+number-sign
+percent-sign
+plus-sign
+pthread_cond_signal
+pthread_key_create
+pthread_key_delete
+signed char
+unsigned __int128
+unsigned char
+unsigned int
+unsigned long
+unsigned long long
+unsigned short

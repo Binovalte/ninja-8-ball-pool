@@ -1,0 +1,45 @@
+.comment
+Android clang version 5.0.300080  (based on LLVM 5.0.300080)
+Incorrect keyframe parameters.
+N10__cxxabiv121__vmi_class_type_infoE
+Not a key frame.
+VP8CheckSignature
+VP8DspInit
+VP8DspInitNEON
+VP8GetSignedValue
+VP8LCheckSignature
+VP8LDspInit
+VP8LDspInitNEON
+WebPInitAlphaProcessing
+WebPInitAlphaProcessingNEON
+WebPInitConvertARGBToYUV
+WebPInitConvertARGBToYUVNEON
+WebPInitCustomIo
+WebPInitDecBufferInternal
+WebPInitDecoderConfig failed
+WebPInitDecoderConfigInternal
+WebPInitSamplers
+WebPInitUpsamplers
+WebPInitUpsamplersNEON
+WebPInitYUV444Converters
+WebPRescalerDspInit
+WebPRescalerDspInitNEON
+_Unwind_GetIPInfo
+cannot create thread specific key for __cxa_get_globals()
+mNativePtr
+nativeCreateFromDirectByteBuffer
+nativeDecodeByteArray
+nativeDecodeStream
+nativeDispose
+nativeFinalize
+nativeGetFrame
+nativeGetSizeInBytes
+nativeRenderFrame
+pthread_cond_signal
+pthread_key_create
+unsigned __int128
+unsigned char
+unsigned int
+unsigned long
+unsigned long long
+unsigned short

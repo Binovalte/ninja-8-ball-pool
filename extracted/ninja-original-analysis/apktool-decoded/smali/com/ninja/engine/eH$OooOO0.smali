@@ -1,0 +1,69 @@
+.class public Lcom/ninja/engine/eH$OooOO0;
+.super Lcom/ninja/engine/eH;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/ninja/engine/eH;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "OooOO0"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/ninja/engine/eH;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public OooOO0(Landroid/view/View;FJLcom/ninja/engine/ooooo00;)Z
+    .locals 6
+
+    .line 1
+    move-object v0, p0
+
+    .line 2
+    move v1, p2
+
+    .line 3
+    move-wide v2, p3
+
+    .line 4
+    move-object v4, p1
+
+    .line 5
+    move-object v5, p5
+
+    .line 6
+    invoke-virtual/range {v0 .. v5}, Lcom/ninja/engine/eH;->OooO0oO(FJLandroid/view/View;Lcom/ninja/engine/ooooo00;)F
+
+    .line 7
+    .line 8
+    .line 9
+    move-result p2
+
+    .line 10
+    invoke-virtual {p1, p2}, Landroid/view/View;->setScaleY(F)V
+
+    .line 11
+    .line 12
+    .line 13
+    iget-boolean p1, p0, Lcom/ninja/engine/wz;->OooO0oo:Z
+
+    .line 14
+    .line 15
+    return p1
+.end method

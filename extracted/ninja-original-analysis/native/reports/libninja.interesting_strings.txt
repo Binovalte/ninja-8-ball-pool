@@ -1,0 +1,44 @@
+()Landroid/content/pm/PackageManager;
+(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;
+.comment
+/data/data/%s
+/data/user/0/%s
+/proc/self/maps
+Android (13818152, +pgo, +bolt, +lto, +mlgo, based on r563880b) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 5e96669f06077099aa41290cdb4c5e6fa0f59349)
+Android (13818152, based on r563880b) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 5e96669f06077099aa41290cdb4c5e6fa0f59349)
+Linker: LLD 21.0.0 (/mnt/disks/build-disk/src/googleplex-android/llvm-r563880-release/out/llvm-project/llvm 5e96669f06077099aa41290cdb4c5e6fa0f59349)
+Popping empty vector!
+_Sat unsigned _Accum
+_Sat unsigned _Fract
+_Sat unsigned long _Accum
+_Sat unsigned long _Fract
+_Sat unsigned short _Accum
+_Sat unsigned short _Fract
+android/content/pm/PackageInfo
+android/content/pm/PackageManager
+art::VMRuntime::setHiddenApiExemptions(_JNIEnv*, _jclass*, _jobjectArray*)
+com/app/framework/core/NativeCore
+getPackageInfo
+getPackageManager
+hideXposed
+out/llvm-project/libcxxabi/src/cxa_demangle.cpp
+out/llvm-project/libcxxabi/src/demangle/ItaniumDemangle.h
+out/llvm-project/libcxxabi/src/demangle/Utility.h
+out/llvm-project/libcxxabi/src/fallback_malloc.cpp
+out/llvm-project/libcxxabi/src/private_typeinfo.cpp
+pthread_key_create
+pthread_key_delete
+signed char
+unsigned 
+unsigned _Accum
+unsigned _Fract
+unsigned __int128
+unsigned char
+unsigned int
+unsigned long
+unsigned long _Accum
+unsigned long _Fract
+unsigned long long
+unsigned short
+unsigned short _Accum
+unsigned short _Fract

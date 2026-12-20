@@ -1,0 +1,55 @@
+.class public final Lcom/ninja/engine/o0000o$OooO0oo;
+.super Lcom/ninja/engine/o0000o$OooO00o;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/ninja/engine/o0000o;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "OooO0oo"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/ninja/engine/o0000o$OooO00o;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public OooO0O0()Ljava/lang/CharSequence;
+    .locals 2
+    .annotation build Lcom/ninja/engine/Ka;
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lcom/ninja/engine/o0000o$OooO00o;->OooO00o:Landroid/os/Bundle;
+
+    .line 2
+    .line 3
+    const-string v1, "ACTION_ARGUMENT_SET_TEXT_CHARSEQUENCE"
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, v1}, Landroid/os/Bundle;->getCharSequence(Ljava/lang/String;)Ljava/lang/CharSequence;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+.end method
