@@ -18,6 +18,10 @@ We aim to:
 - Research whether the login screen can be bypassed for authorized testing.
 - Modify and rebuild the APK to test potential solutions.
 
+Contributions Welcome!
+This is an open reverse-engineering project. Anyone interested in Android reverse engineering, APK analysis, or authentication research is welcome to fork this repository, investigate the application, share findings, and submit Pull Requests.
+Our goal is to collaboratively understand the Ninja APK authentication mechanism and investigate possible login-screen bypasses for authorized testing.
+
 Tools Used
 
 - REA (Reverse Engineering Anything) – APK analysis and reverse engineering.
